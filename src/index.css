@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #e5e7eb;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom scrollbar to look premium */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 3px;
+  border: 1px solid #222222;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Premium gradient borders and cards */
+.premium-glow {
+  box-shadow: 0 0 50px -12px rgba(212, 175, 55, 0.08);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFE082 0%, #D4AF37 50%, #B5962F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D4AF37 0%, #B5962F 100%);
+}
+
+.gold-border {
+  border-color: #D4AF37;
+}
+
+.border-sophisticated {
+  border-color: #1A1A1A;
+}
+
+.bg-institutional-header {
+  background-color: #0A0A0A;
+}
+
+.bg-institutional-card {
+  background-color: #111111;
+}
+
+.bg-institutional-dark {
+  background-color: #050505;
+}
+

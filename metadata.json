@@ -1,0 +1,6 @@
+{
+  "name": "WeWealth",
+  "description": "Premium Indian real asset investment platform combining listed REITs, listed InvITs, and private commercial real estate SPVs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
